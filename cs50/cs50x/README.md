@@ -272,4 +272,5 @@ will start the project soon
 - CS50P FINAL PROJECT MAKING.
 
 ### Day 68, (November 27, 2026)
-- DRAFTING OF THE CONCEPT of the full stack project with ai integration i want for my cs50 final project. including techstack, architecture, and architectural desicions.
+- DRAFTING OF THE CONCEPT of the full stack project with ai integration i want for my cs50 final project. including techstack
+- architectural decicions and concept
