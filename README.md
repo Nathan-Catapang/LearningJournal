@@ -1,4 +1,4 @@
-# The Learning Journal
+# The Learning Journal v2
 
 Welcome to my personal developer playground. This repository is where I track the tech stacks I use, the engineering concepts I explore, and my overall progression as a developer.
 
