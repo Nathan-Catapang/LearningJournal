@@ -280,3 +280,6 @@ will start the project soon
 
 ### Day 71, (November 29, 2026)
 - Client Side Revisions
+
+### Day 72, (December 11, 2026)
+- sick leave
