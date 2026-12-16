@@ -69,8 +69,5 @@
 # Day 20, (Noveber16, 2026)
 - Project start audit for python final project.
 
-# Day 21 (November 17, 2026)
-- continuation
-
 # Day 22, (November 20, 2026)
 - finsihed project test twist python
