@@ -66,8 +66,11 @@
 ### Day 19, (November 9, 2026)
 - Learning to track frequency and counter logic.
 
-# Day 20, (Noveber16, 2026)
+### Day 20, (Noveber16, 2026)
 - Project start audit for python final project.
 
-# Day 22, (November 20, 2026)
+### Day 22, (November 20, 2026)
 - finsihed project test twist python
+
+### Day 23, (December 20, 2026) 
+- benchmarkin and natural selection for application
