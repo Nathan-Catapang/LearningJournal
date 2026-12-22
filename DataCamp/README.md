@@ -49,7 +49,7 @@
 ### Day 14, (October 31, 2026)
 - Document Object model tailored to frontend.
 
-### Day 15 (November 2, 2026)
+### Day 15, (November 2, 2026)
 - javascript and typescript Web APIs
 - typescript superset applications.
 
@@ -66,7 +66,7 @@
 ### Day 19, (November 9, 2026)
 - Learning to track frequency and counter logic.
 
-### Day 20, (Noveber16, 2026)
+### Day 20, (Noveber 16, 2026)
 - Project start audit for python final project.
 
 ### Day 22, (November 20, 2026)
@@ -74,3 +74,6 @@
 
 ### Day 23, (December 20, 2026) 
 - benchmarkin and natural selection for application
+
+### Day 24, (December 21, 2026)
+- high level QLoRA and Abliteration.
