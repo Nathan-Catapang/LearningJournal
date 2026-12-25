@@ -80,3 +80,6 @@
 
 ### Day 25, (December 24 2026)
 - Christmas grind break.
+
+### Day 26, (December 25 2026)
+- First tech christmas ggs!!
