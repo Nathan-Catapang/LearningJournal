@@ -78,8 +78,10 @@
 ### Day 24, (December 21, 2026)
 - high level QLoRA and Abliteration.
 
-### Day 25, (December 24 2026)
+### Day 25, (December 24, 2026)
 - Christmas grind break.
 
-### Day 26, (December 25 2026)
+### Day 26, (December 25, 2026)
 - First tech christmas ggs!!
+
+### Day 27, (December 26, 2026)
