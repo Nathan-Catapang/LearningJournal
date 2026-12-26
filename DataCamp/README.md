@@ -66,16 +66,19 @@
 ### Day 19, (November 9, 2026)
 - Learning to track frequency and counter logic.
 
+### Day 23, (December 15, 2026)
+- Learning about abliteration and open weights models high level application
+
 ### Day 20, (Noveber 16, 2026)
 - Project start audit for python final project.
 
 ### Day 22, (November 20, 2026)
 - finsihed project test twist python
 
-### Day 23, (December 20, 2026) 
+### Day 23, (December 21, 2026) 
 - benchmarkin and natural selection for application
 
-### Day 24, (December 21, 2026)
+### Day 24, (December 22, 2026)
 - high level QLoRA and Abliteration.
 
 ### Day 25, (December 24, 2026)
@@ -83,5 +86,3 @@
 
 ### Day 26, (December 25, 2026)
 - First tech christmas ggs!!
-
-### Day 27, (December 26, 2026)
