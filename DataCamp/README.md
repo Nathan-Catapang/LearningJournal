@@ -85,3 +85,4 @@
 - First tech christmas ggs!!
 
 ### Day 27, (December 26, 2026)
+- ML math
