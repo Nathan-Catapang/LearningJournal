@@ -86,3 +86,6 @@
 
 ### Day 27, (December 26, 2026)
 - ML math
+
+### Day 28, (December 30, 2026)
+- new year ML math grind 
